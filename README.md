@@ -14,11 +14,10 @@
 
 ## 🧑‍💻 About Me
 
-I'm a **Full Stack Software Engineer** from **Bukhara, Uzbekistan** with hands-on experience building production-grade backend systems, responsive web applications, and cross-platform mobile apps.
+I'm a **Full Stack Software Engineer** from **Fergana, Uzbekistan** with hands-on experience building production-grade backend systems, responsive web applications, and cross-platform mobile apps.
 
 - 🔭 Currently working on **enterprise-level Spring Boot microservices** and **TypeScript/React frontends**
 - 🛠️ Experienced in building **RESTful APIs**, **event-driven architectures**, and **containerized deployments**
-- 📱 Also develop **cross-platform mobile apps** with Flutter/Dart
 - 🐳 Familiar with **Docker**, **CI/CD pipelines**, and cloud-based deployments
 - 🌱 Continuously learning **System Design**, **Kafka**, and **Cloud Native** patterns
 - 🤝 Open to **collaboration** on impactful open-source or product projects
@@ -42,10 +41,6 @@ I'm a **Full Stack Software Engineer** from **Bukhara, Uzbekistan** with hands-o
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### 📱 Mobile
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
 ### 🗄️ Databases
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
